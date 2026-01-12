@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CarGame — Scenic Drive</title>
+  <meta name="description" content="Scenic Drive — procedurally drawn 2D car demo with parallax scenery and smooth physics." />
+  <meta name="theme-color" content="#87ceeb" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23ff6b6b' rx='12'/%3E%3Ccircle cx='32' cy='24' r='10' fill='%23ffd86b'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div id="speed">Speed: 0</div>
+    <div id="distance">Distance: 0</div>
+    <div id="score">Score: 0</div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="visible" role="dialog" aria-modal="true" aria-labelledby="title">
+    <h1 id="title">Scenic Drive</h1>
+    <p>Beautiful procedurally drawn scenery. Use arrow keys or A/D to steer. Touch controls available on mobile.</p>
+    <div class="hint">Tip: press <strong>W</strong>/<strong>↑</strong> to accelerate, <strong>S</strong>/<strong>↓</strong> to brake.</div>
+    <div style="height:12px"></div>
+    <button id="startBtn">Start Drive</button>
+    <div style="height:8px"></div>
+    <div style="color:#ddd;margin-top:12px;font-size:13px;opacity:0.95">Version: 1.0 — Local preview available at <em>http://localhost:8000</em></div>
+  </div>
+
+  <div id="touchControls">
+    <button class="tc left">◀</button>
+    <button class="tc accel">▲</button>
+    <button class="tc right">▶</button>
+    <button class="tc brake">▼</button>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
